@@ -1,0 +1,23 @@
+[
+  {
+    "id": "239c3d5e-ad1a-4963-a4d1-5a87ce37736d",
+    "title": "Issue 0",
+    "description": "Moonlight Sonata",
+    "priority": "high",
+    "status": "open"
+  },
+  {
+    "id": "533a4965-2d04-4136-9912-62b360bb22e0",
+    "title": "Issue 1",
+    "description": "Ground Control To Major Tom",
+    "priority": "high",
+    "status": "open"
+  },
+  {
+    "id": "6c579584-3079-4302-bdb2-0b80a9aeac36",
+    "title": "Issue 2",
+    "description": "Fly me to the Moon",
+    "priority": "low",
+    "status": "open"
+  }
+]
